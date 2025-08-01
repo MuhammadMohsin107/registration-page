@@ -1,0 +1,167 @@
+/* ===================================
+   Fonts and Variables
+=================================== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+:root {
+  --primary-color: #465485;
+  --primary-color-dark: #3f4370;
+  --text-dark: #333333;
+  --text-light: #767368;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+}
+
+/* ===================================
+   Left Content Section (Form Area)
+=================================== */
+.content {
+  margin-left: auto;
+  padding: 2rem;
+  width: 100%;
+  max-width: 550px;
+}
+
+/* -----------------------------------
+   Logo Section
+----------------------------------- */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.logo img {
+  max-width: 40px;
+}
+
+/* -----------------------------------
+   Heading
+----------------------------------- */
+.content h1 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+}
+
+/* -----------------------------------
+   Form Structure
+----------------------------------- */
+.content form {
+  display: grid;
+  gap: 3rem;
+}
+
+/* Form row with two inputs side by side */
+.input_row {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Individual Input Group Styling */
+.input_group {
+  position: relative;
+  width: 100%;
+}
+
+.input_group input {
+  width: 100%;
+  padding: 1rem 0;
+  font-size: 1rem;
+  color: var(--text-dark);
+  border: none;
+  outline: none;
+  border-bottom: 2px solid var(--primary-color);
+  background: transparent;
+}
+
+/* Error Border for Invalid Fields */
+.input_group.error input {
+  border-color: red;
+}
+
+/* Floating Labels */
+.input_group label {
+  position: absolute;
+  left: 0;
+  top: 1rem;
+  font-size: 1rem;
+  color: var(--text-dark);
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* Label moves up when input is focused or not empty */
+.input_group input:focus ~ label,
+.input_group input:not(:placeholder-shown) ~ label {
+  top: -0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.input_group .error_field {
+  position: absolute;
+  left: 0;
+  bottom: -22px;
+  font-size: 0.8rem;
+  color: red;
+}
+
+.content button {
+  display: block;
+  margin: auto;
+  padding: 1rem 4rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--white);
+  background-color: #f1bdbd;
+
+  border: none;
+  border-radius: 5rem;
+  outline: none;
+  cursor: pointer;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease;
+}
+
+/* Optional: hover effect */
+.content button:hover {
+  color: #333333;
+
+  background-color: #f1bdbd;
+  opacity: 0.95;
+}
+
+/* ===================================
+   Right Side Image Section
+=================================== */
+.image {
+  height: 100%;
+  margin-left: 8rem;
+  background-image: url("assets/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}

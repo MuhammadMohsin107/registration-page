@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Page Title -->
+    <title>Registration Page</title>
+  </head>
+
+  <body>
+    <!-- Main container for the registration page -->
+    <div class="container">
+      <!-- Left-side content: form, heading, and logo -->
+      <div class="content">
+        <!-- Logo section -->
+        <div class="logo">
+          <img src="assets/project.png" alt="logo" />
+          <span>Space Program</span>
+        </div>
+
+        <!-- Heading for the form -->
+        <h1>Registration Form</h1>
+
+        <!-- Registration form begins here -->
+        <form id="form" action="#">
+          <!-- Row for First and Last Name fields -->
+          <div class="input_row">
+            <!-- First Name Input -->
+            <div class="input_group">
+              <input
+                type="text"
+                id="firstname"
+                name="firstname"
+                placeholder=" "
+              />
+              <label for="firstname">First Name</label>
+              <span class="error_field"></span>
+            </div>
+
+            <!-- Last Name Input -->
+            <div class="input_group">
+              <input
+                type="text"
+                id="lastname"
+                name="lastname"
+                placeholder=" "
+              />
+              <label for="lastname">Last Name</label>
+              <span class="error_field"></span>
+            </div>
+          </div>
+
+          <!-- Username Input -->
+          <div class="input_group">
+            <input type="text" id="username" name="username" placeholder=" " />
+            <label for="username">User Name</label>
+            <span class="error__field"></span>
+          </div>
+
+          <!-- Email Input -->
+          <div class="input_group">
+            <input type="text" id="email" name="email" placeholder=" " />
+            <label for="email">Email</label>
+            <span class="error_field"></span>
+          </div>
+
+          <!-- Phone Number Input -->
+          <div class="input_group">
+            <input type="text" id="phone" name="phone" placeholder=" " />
+            <label for="phone">Phone Number</label>
+            <span class="error_field"></span>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit">Register</button>
+        </form>
+      </div>
+
+      <!-- Right-side decorative image container -->
+      <div class="image"></div>
+    </div>
+
+    <!-- JavaScript file for form validation or interactions -->
+    <script src="script.js"></script>
+  </body>
+</html>
